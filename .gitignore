@@ -1,0 +1,18 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+
+# Exclude all markdown files
+*.md
+
+# Exclude shell scripts except start.sh
+*.sh
+!start.sh
+
+# Exclude log files
+*.log
+
+# Exclude test files
+test-*.js
